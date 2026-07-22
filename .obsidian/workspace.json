@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java学习/JAVA基础/JAVA 基础.md",
+                "file": "Git 仓库管理/Git使用.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "JAVA 基础"
+              "title": "Git使用"
             }
           }
         ]
@@ -227,12 +227,13 @@
       "bases:新建数据库": false
     }
   },
-  "active": "5a52023b92461366",
+  "active": "461246cfea4c4f8e",
   "lastOpenFiles": [
+    "Java学习/JAVA基础/JAVA 基础.md",
+    "Git 仓库管理/Git使用.md",
     "Java学习/JAVA基础/pics/HARO0013.jpg",
     "Java学习/JAVA基础/pics",
     "Java学习/pics test.md",
-    "Java学习/JAVA基础/JAVA 基础.md",
     "Java学习/JAVA基础",
     "Java学习/Test/Java学习.md",
     "Java学习/Test/pics/HARO0013.jpg",
@@ -257,7 +258,6 @@
     "Java学习/未命名 3.md",
     "Java学习/未命名 2.md",
     "pics/유카_secretclass (85) 1.jpg",
-    "pics/유카_secretclass (85).jpg",
     "pics",
     "新建文件夹",
     "4.md",
