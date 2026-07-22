@@ -1,0 +1,272 @@
+{
+  "main": {
+    "id": "779f93359627a351",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d5bff58ae2a4b62",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "461246cfea4c4f8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java学习/JAVA基础/JAVA 基础.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "JAVA 基础"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e80cbb21ab7c8a8a",
+    "type": "split",
+    "children": [
+      {
+        "id": "36065106deddb388",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5a52023b92461366",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "1b73817b67502261",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "cad81944334319ef",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e51f21bf8f2a507f",
+    "type": "split",
+    "children": [
+      {
+        "id": "84cc7f50d65ec8f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f946aaffac3a65a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Java学习/Java学习.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Java学习 的反向链接列表"
+            }
+          },
+          {
+            "id": "43ce4de2b08a9dca",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "7b222c9ead3f7921",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "e905e2075375ff9a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Java学习.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Java学习 的大纲"
+            }
+          },
+          {
+            "id": "f3231522295d9d95",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Java学习/pics test.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "pics test 的出链列表"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "3f6d358025f99bfb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "39e818549cce602d",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Java学习/pics test.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.7132754626224413,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "pics test 的关系图"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "5a52023b92461366",
+  "lastOpenFiles": [
+    "Java学习/JAVA基础/pics/HARO0013.jpg",
+    "Java学习/JAVA基础/pics",
+    "Java学习/pics test.md",
+    "Java学习/JAVA基础/JAVA 基础.md",
+    "Java学习/JAVA基础",
+    "Java学习/Test/Java学习.md",
+    "Java学习/Test/pics/HARO0013.jpg",
+    "Java学习/Test/pics",
+    "Java学习/Test",
+    "Java学习/pics/HARO0013.jpg",
+    "Java学习/pics/pics/HARO0013.jpg",
+    "Java学习/pics/pics",
+    "Java学习/pics",
+    "pics/HRN_9250.jpg",
+    "Java学习/pics/XR-Uncensored-Shi-Anan-see-through-tulle-MissKON.com-089.jpg",
+    "pics/HRN_9250 1.jpg",
+    "pics/V.mp4",
+    "pics/XR-Uncensored-Shi-Anan-see-through-tulle-MissKON.com-095.jpg",
+    "pics/BLUECAKE-Hikari-Vol.04-BAD-DOCTOR-Succubus-RED.Ver-MrCong.com-138.jpg",
+    "未命名/未命名.md",
+    "Java学习/未命名 1.md",
+    "未命名 1.md",
+    "未命名 2.md",
+    "未命名 3.md",
+    "未命名.md",
+    "Java学习/未命名 3.md",
+    "Java学习/未命名 2.md",
+    "pics/유카_secretclass (85) 1.jpg",
+    "pics/유카_secretclass (85).jpg",
+    "pics",
+    "新建文件夹",
+    "4.md",
+    "3.md",
+    "1.md",
+    "2.md",
+    "未命名 2.base",
+    "大学物理/1.md",
+    "Java学习/初始.md",
+    "欢迎.md"
+  ]
+}
